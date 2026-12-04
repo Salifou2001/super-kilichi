@@ -5,8 +5,7 @@
   "scripts": {
     "start": "node server.js",
     "db:deploy": "npx prisma migrate deploy && npx prisma db seed"
-<<<<<<< HEAD
-=======
+
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
@@ -18,6 +17,5 @@
   },
   "devDependencies": {
     "prisma": "^7.10.1"
->>>>>>> d3ecbd8cf82f79458575ad99a2c0b07dda15fe9d
   }
 }
