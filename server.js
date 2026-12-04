@@ -6,8 +6,7 @@ const { PrismaClient } = require('@prisma/client');
 require('dotenv').config();
 
 const app = express();
-const prisma = new PrismaClient();
-require('dotenv/config');
+require('dotenv').config();
 const { PrismaPg } = require('@prisma/adapter-pg');
 const { Pool } = require('pg');
 const pool = new Pool({
@@ -15,6 +14,7 @@ const pool = new Pool({
   ssl: { rejectUnauthorized: false },
 });
 const adapter = new PrismaPg(pool);
+const prisma = new PrismaClient({ adapter });
 const PORT = process.env.PORT || 3000;
 
 app.use(cors());
