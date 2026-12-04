@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
@@ -6,6 +7,24 @@ require('dotenv').config();
 
 const app = express();
 const prisma = new PrismaClient();
+=======
+require('dotenv/config');
+const express = require('express');
+const cors = require('cors');
+const { PrismaClient } = require('@prisma/client');
+const { PrismaPg } = require('@prisma/adapter-pg');
+const { Pool } = require('pg');
+const path = require('path');
+const pool = new Pool({
+  connectionString: process.env.DATABASE_URL,
+  ssl: { rejectUnauthorized: false },
+});
+const adapter = new PrismaPg(pool);
+const prisma = new PrismaClient({ adapter });
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+>>>>>>> d3ecbd8cf82f79458575ad99a2c0b07dda15fe9d
 
 app.use(cors());
 app.use(express.json());
@@ -148,7 +167,11 @@ app.post('/api/enterprise/expenses', verifyAdmin, async (req, res) => {
   res.status(201).json(expense);
 });
 
+<<<<<<< HEAD
 const PORT = process.env.PORT || 3000;
+=======
+
+>>>>>>> d3ecbd8cf82f79458575ad99a2c0b07dda15fe9d
 app.listen(PORT, () => {
   console.log(`SUPER KILICHI serveur démarré sur http://localhost:${PORT}`);
 });

@@ -4,7 +4,10 @@ generator client {
 
 datasource db {
   provider = "postgresql"
+<<<<<<< HEAD
   url      = env("DATABASE_URL")
+=======
+>>>>>>> d3ecbd8cf82f79458575ad99a2c0b07dda15fe9d
 }
 
 model Product {
