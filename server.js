@@ -6,7 +6,6 @@ const { PrismaClient } = require('@prisma/client');
 require('dotenv').config();
 
 const app = express();
-require('dotenv').config();
 const { PrismaPg } = require('@prisma/adapter-pg');
 const { Pool } = require('pg');
 const pool = new Pool({
