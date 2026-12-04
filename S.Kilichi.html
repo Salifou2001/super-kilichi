@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUPER KILICHI — Le vrai goût du Sahel | Viande séchée du Niger</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'sans-serif'],
+            script: ['"Pacifico"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            sahel: {
+              dark: '#140B07',
+              earth: '#2A140A',
+              yellow: '#FACC15',
+              amber: '#F59E0B',
+              chili: '#DC2626',
+              leaf: '#16A34A',
+              cream: '#FFFBEB'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .sahel-bg {
+      background:
+        radial-gradient(circle at 78% 18%, rgba(245, 158, 11, 0.35), transparent 42%),
+        radial-gradient(circle at 20% 80%, rgba(220, 38, 38, 0.28), transparent 48%),
+        linear-gradient(180deg, #1A0D07 0%, #2B1308 55%, #140A05 100%);
+    }
+    .bogolan-strip {
+      height: 14px;
+      background-image:
+        linear-gradient(135deg, #FACC15 25%, transparent 25%),
+        linear-gradient(225deg, #DC2626 25%, transparent 25%),
+        linear-gradient(45deg, #16A34A 25%, transparent 25%),
+        linear-gradient(315deg, #140B07 25%, #2A140A 25%);
+      background-position: 14px 0, 14px 0, 0 0, 0 0;
+      background-size: 14px 14px;
+      background-repeat: repeat-x;
+    }
+  </style>
+</head>
+<body class="sahel-bg text-white font-sans antialiased selection:bg-sahel-yellow selection:text-sahel-dark">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 bg-sahel-dark/95 backdrop-blur-md border-b border-sahel-yellow/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="font-display text-3xl sm:text-4xl tracking-wider text-sahel-yellow drop-shadow">
+          SUPER KILICHI
+        </span>
+        <span class="hidden sm:inline-block text-xs font-bold uppercase px-2.5 py-1 rounded bg-sahel-chili text-white">
+          🇧🇫 • 🇳🇪
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-amber-100/90">
+        <a href="#boutique" class="hover:text-sahel-yellow transition">Nos formats (500F - 5 000F)</a>
+        <a href="#qualites" class="hover:text-sahel-yellow transition">Qualité & Origine</a>
+        <a href="#contact" class="hover:text-sahel-yellow transition">Wemtenga • Contact</a>
+      </nav>
+
+      <button onclick="toggleCart(true)" class="flex items-center gap-2 bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-extrabold px-4 py-2.5 rounded-full text-sm shadow-lg transition active:scale-95">
+        <span>🛒 Panier</span>
+        <span id="cart-badge" class="bg-sahel-dark text-sahel-yellow text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+      </button>
+    </div>
+    <div class="bogolan-strip"></div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative pt-12 pb-16 sm:py-20 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <p class="font-script text-2xl sm:text-3xl text-sahel-yellow">
+          Le vrai goût du Sahel
+        </p>
+
+        <h1 class="font-display text-6xl sm:text-7xl lg:text-8xl tracking-wide leading-[0.95] text-sahel-yellow drop-shadow-[0_4px_12px_rgba(0,0,0,0.8)]">
+          SUPER KILICHI
+        </h1>
+
+        <div class="inline-block bg-black/75 border border-sahel-yellow/40 px-4 py-2 rounded-lg">
+          <p class="font-script text-lg sm:text-2xl text-white">
+            Viande séchée du Niger
+          </p>
+        </div>
+
+        <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em] text-amber-200 pt-1">
+          TRADITION • QUALITÉ • SAVEURS AUTHENTIQUES
+        </p>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <span class="bg-sahel-chili text-white font-display text-2xl tracking-wider px-4 py-1.5 rounded-md shadow">
+            🌶️ KILICHI PIMENTÉ
+          </span>
+          <span class="bg-sahel-leaf text-white font-display text-2xl tracking-wider px-4 py-1.5 rounded-md shadow">
+            🧂 KILICHI SALÉ
+          </span>
+        </div>
+
+        <div class="pt-4 flex flex-wrap items-center gap-4">
+          <a href="#boutique" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-extrabold px-7 py-4 rounded-xl text-sm sm:text-base shadow-xl transition">
+            Commander (Dès 500 FCFA)
+          </a>
+          <a href="#contact" class="bg-white/10 hover:bg-white/15 border border-white/25 text-white font-bold px-6 py-4 rounded-xl text-sm sm:text-base transition">
+            Ouagadougou • Wemtenga
+          </a>
+        </div>
+      </div>
+
+      <!-- Carte visuelle rappelant les prix de l'affiche -->
+      <div class="lg:col-span-5">
+        <div class="bg-sahel-earth/90 border-2 border-sahel-yellow/60 rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
+          <div class="text-center border-b border-sahel-yellow/20 pb-4">
+            <span class="inline-block bg-sahel-yellow text-sahel-dark font-display text-2xl tracking-wider px-5 py-1 rounded-full">
+              NOS PRIX
+            </span>
+            <p class="text-xs text-amber-200 mt-2">Disponibles en <strong>Pimenté</strong> et <strong>Salé</strong></p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-center">
+            <button onclick="quickSelectPrice(500)" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-display text-3xl py-2.5 rounded-xl shadow transition">500F</button>
+            <button onclick="quickSelectPrice(1000)" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-display text-3xl py-2.5 rounded-xl shadow transition">1 000F</button>
+            <button onclick="quickSelectPrice(2000)" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-display text-3xl py-2.5 rounded-xl shadow transition">2 000F</button>
+            <button onclick="quickSelectPrice(3000)" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-display text-3xl py-2.5 rounded-xl shadow transition">3 000F</button>
+            <button onclick="quickSelectPrice(5000)" class="col-span-2 sm:col-span-1 bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-display text-3xl py-2.5 rounded-xl shadow transition">5 000F</button>
+          </div>
+
+          <p class="text-center text-xs text-amber-100/80">
+            Cliquez sur un tarif pour l'ajouter directement au panier • Livraison & expédition possible
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOUTIQUE : KILICHI PIMENTÉ & KILICHI SALÉ -->
+  <section id="boutique" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-sahel-yellow font-bold text-xs uppercase tracking-widest">Boutique Officielle Super Kilichi</span>
+        <h2 class="font-display text-4xl sm:text-5xl tracking-wide text-white mt-1">
+          CHOISISSEZ VOTRE SAVEUR & FORMAT
+        </h2>
+      </div>
+
+      <div class="flex flex-wrap gap-2">
+        <button onclick="setFlavorFilter('ALL', this)" class="flavor-btn px-4 py-2 rounded-full text-xs font-extrabold bg-sahel-yellow text-sahel-dark">Tous (10)</button>
+        <button onclick="setFlavorFilter('PIMENTÉ', this)" class="flavor-btn px-4 py-2 rounded-full text-xs font-extrabold bg-sahel-chili text-white">🌶️ Kilichi Pimenté</button>
+        <button onclick="setFlavorFilter('SALÉ', this)" class="flavor-btn px-4 py-2 rounded-full text-xs font-extrabold bg-sahel-leaf text-white">🧂 Kilichi Salé</button>
+      </div>
+    </div>
+
+    <div id="products-grid" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <!-- Rempli par JS -->
+    </div>
+  </section>
+
+  <!-- 4 ENGAGEMENTS QUALITÉ (DE L'AFFICHE) -->
+  <section id="qualites" class="bg-black/40 border-y border-sahel-yellow/20 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="bg-sahel-earth/70 border border-sahel-yellow/20 rounded-2xl p-6">
+          <div class="w-12 h-12 mx-auto rounded-full border-2 border-sahel-yellow text-sahel-yellow flex items-center justify-center text-xl mb-3">🛡️</div>
+          <h3 class="font-bold text-sm sm:text-base text-white">Très bonne qualité</h3>
+        </div>
+        <div class="bg-sahel-earth/70 border border-sahel-yellow/20 rounded-2xl p-6">
+          <div class="w-12 h-12 mx-auto rounded-full border-2 border-sahel-yellow text-sahel-yellow flex items-center justify-center text-xl mb-3">🌿</div>
+          <h3 class="font-bold text-sm sm:text-base text-white">100% naturel sans conservateur</h3>
+        </div>
+        <div class="bg-sahel-earth/70 border border-sahel-yellow/20 rounded-2xl p-6">
+          <div class="w-12 h-12 mx-auto rounded-full border-2 border-sahel-yellow text-sahel-yellow flex items-center justify-center text-xl mb-3">☀️</div>
+          <h3 class="font-bold text-sm sm:text-base text-white">Viande bien séchée et propre</h3>
+        </div>
+        <div class="bg-sahel-earth/70 border border-sahel-yellow/20 rounded-2xl p-6">
+          <div class="w-12 h-12 mx-auto rounded-full border-2 border-sahel-yellow text-sahel-yellow flex items-center justify-center text-xl mb-3">★</div>
+          <h3 class="font-bold text-sm sm:text-base text-white">Goût unique et authentique</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFOS PRATIQUES : WEMTENGA, CONTACTS & LIVRAISON -->
+  <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-sahel-earth border border-sahel-yellow/30 rounded-2xl p-6 flex items-start gap-4">
+        <span class="text-2xl">📍</span>
+        <div>
+          <h3 class="font-extrabold text-sahel-yellow text-base">Boutique Physique</h3>
+          <p class="text-sm text-amber-100 mt-1">Située à <strong>Ouagadougou</strong><br>Quartier <strong>Wemtenga</strong></p>
+        </div>
+      </div>
+
+      <div class="bg-sahel-earth border border-sahel-yellow/30 rounded-2xl p-6 flex items-start gap-4">
+        <span class="text-2xl">💬</span>
+        <div>
+          <h3 class="font-extrabold text-sahel-yellow text-base">Contact & WhatsApp</h3>
+          <p class="text-sm font-bold text-white mt-1 space-y-1">
+            <a href="https://wa.me/22666049458" target="_blank" class="block hover:text-sahel-yellow">+226 66.04.94.58</a>
+            <a href="https://wa.me/22670072817" target="_blank" class="block hover:text-sahel-yellow">+226 70.07.28.17</a>
+          </p>
+        </div>
+      </div>
+
+      <div
+  id="delivery-card"
+  onclick="sendDeliveryToSecretary()"
+  role="button"
+  tabindex="0"
+  title="Cliquer pour envoyer la commande de livraison à la secrétaire sur WhatsApp"
+  class="bg-sahel-earth border border-sahel-yellow/30 hover:border-sahel-yellow rounded-2xl p-6 flex items-start gap-4 cursor-pointer transition transform hover:-translate-y-0.5 shadow-lg group"
+>
+  <span class="text-2xl group-hover:scale-110 transition-transform">🚚</span>
+  <div>
+    <h3 class="font-extrabold text-sahel-yellow text-base flex items-center gap-2">
+      <span>Livraison & Expédition</span>
+      <span class="text-[11px] bg-sahel-yellow text-sahel-dark px-2 py-0.5 rounded-full font-extrabold">
+        Commander
+      </span>
+    </h3>
+    <p class="text-sm text-amber-100 mt-1">
+      <strong>LIVRAISON & EXPÉDITION POSSIBLE</strong><br>
+      Rapide et soignée • <span class="underline text-sahel-yellow">Envoyer à la secrétaire</span>
+    </p>
+  </div>
+</div>
+    </div>
+
+    <div class="mt-12 text-center space-y-2">
+      <p class="font-script text-3xl sm:text-4xl text-white">Tu me fais confiance...</p>
+      <p class="font-script text-xl sm:text-2xl text-sahel-yellow">Merci pour votre soutien ! ♥</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="bogolan-strip"></div>
+  <footer class="bg-sahel-dark py-6 text-center text-xs text-amber-200/70">
+    © 2026 SUPER KILICHI — Viande séchée du Niger • Ouagadougou (Wemtenga)
+  </footer>
+
+  <!-- TIROIR PANIER -->
+  <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-black/70 z-50 hidden"></div>
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-sahel-earth border-l border-sahel-yellow/30 z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="p-5 border-b border-sahel-yellow/20 flex items-center justify-between bg-sahel-dark">
+      <h3 class="font-display text-2xl tracking-wider text-sahel-yellow">VOTRE PANIER SUPER KILICHI</h3>
+      <button onclick="toggleCart(false)" class="w-8 h-8 rounded-full bg-white/10 text-white font-bold">✕</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-5 space-y-5">
+      <div id="cart-items" class="space-y-3"></div>
+
+      <form id="order-form" onsubmit="placeOrder(event)" class="hidden space-y-3 pt-4 border-t border-sahel-yellow/20">
+        <h4 class="text-xs font-extrabold uppercase text-sahel-yellow">Vos coordonnées de livraison</h4>
+        <input type="text" id="client-name" required placeholder="Nom et prénom *" class="w-full px-3.5 py-2.5 rounded-xl bg-sahel-dark border border-white/15 text-sm text-white">
+        <input type="tel" id="client-phone" required placeholder="Numéro téléphone / WhatsApp *" class="w-full px-3.5 py-2.5 rounded-xl bg-sahel-dark border border-white/15 text-sm text-white">
+        <input type="text" id="client-zone" required placeholder="Quartier / Ville (Ex: Wemtenga, Ouaga 2000, Expédition...)" class="w-full px-3.5 py-2.5 rounded-xl bg-sahel-dark border border-white/15 text-sm text-white">
+        <select id="client-payment" class="w-full px-3.5 py-2.5 rounded-xl bg-sahel-dark border border-white/15 text-sm text-white">
+          <option value="CASH_ON_DELIVERY">Paiement à la livraison / retrait</option>
+          <option value="ORANGE_MONEY">Orange Money</option>
+          <option value="MOOV_MONEY">Moov Money</option>
+          <option value="WAVE">Wave</option>
+        </select>
+        <button type="submit" class="w-full bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-extrabold py-3.5 rounded-xl text-sm shadow-lg transition">
+          Valider & Envoyer sur WhatsApp
+        </button>
+      </form>
+    </div>
+
+    <div class="p-5 border-t border-sahel-yellow/20 bg-sahel-dark flex justify-between items-center">
+      <span class="text-sm font-bold text-amber-100">Total</span>
+      <span id="cart-total" class="font-display text-3xl text-sahel-yellow">0 FCFA</span>
+    </div>
+  </aside>
+
+  <script>
+    const API_BASE_URL = '/api/public';
+    const WHATSAPP_NUMBERS = ['22666049458', '22670072817'];
+
+    const prices = [500, 1000, 2000, 3000, 5000];
+    const products = [
+      ...prices.map((price, idx) => ({
+        id: idx + 1,
+        name: `Kilichi Pimenté (${price.toLocaleString('fr-FR')}F)`,
+        flavor: 'PIMENTÉ',
+        price,
+        stockQty: 30,
+        badge: '🌶️ Pimenté'
+      })),
+      ...prices.map((price, idx) => ({
+        id: idx + 101,
+        name: `Kilichi Salé (${price.toLocaleString('fr-FR')}F)`,
+        flavor: 'SALÉ',
+        price,
+        stockQty: 30,
+        badge: '🧂 Salé'
+      }))
+    ];
+
+    let activeFlavor = 'ALL';
+    let cart = [];
+
+    function setFlavorFilter(flavor, btnEl) {
+      activeFlavor = flavor;
+      document.querySelectorAll('.flavor-btn').forEach(b => b.classList.remove('ring-2', 'ring-white'));
+      if (btnEl) btnEl.classList.add('ring-2', 'ring-white');
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('products-grid');
+      const list = activeFlavor === 'ALL' ? products : products.filter(p => p.flavor === activeFlavor);
+
+      grid.innerHTML = list.map(p => `
+        <div class="bg-sahel-earth/90 border border-sahel-yellow/30 rounded-2xl p-4 flex flex-col justify-between shadow-lg hover:border-sahel-yellow transition">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[11px] font-extrabold px-2.5 py-1 rounded-full ${p.flavor === 'PIMENTÉ' ? 'bg-sahel-chili text-white' : 'bg-sahel-leaf text-white'}">
+                ${p.badge}
+              </span>
+              <span class="text-xs text-amber-200/80 font-semibold">Viande du Niger</span>
+            </div>
+            <h3 class="font-bold text-sm text-white">${p.name}</h3>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between">
+            <span class="font-display text-2xl text-sahel-yellow">${p.price.toLocaleString('fr-FR')}F</span>
+            <button onclick="addToCart(${p.id})" class="bg-sahel-yellow hover:bg-sahel-amber text-sahel-dark font-extrabold text-xs px-3.5 py-2 rounded-lg transition">
+              + Ajouter
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function quickSelectPrice(price) {
+      const defaultPimente = products.find(p => p.flavor === 'PIMENTÉ' && p.price === price);
+      if (defaultPimente) addToCart(defaultPimente.id);
+    }
+
+    function addToCart(id) {
+      const prod = products.find(p => p.id === id);
+      if (!prod) return;
+      const found = cart.find(i => i.id === id);
+      if (found) found.qty++;
+      else cart.push({ ...prod, qty: 1 });
+      updateCart();
+      toggleCart(true);
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      updateCart();
+    }
+
+    function updateCart() {
+      const badge = document.getElementById('cart-badge');
+      const container = document.getElementById('cart-items');
+      const totalEl = document.getElementById('cart-total');
+      const form = document.getElementById('order-form');
+
+      const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+      const totalFcfa = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+
+      badge.textContent = totalQty;
+      totalEl.textContent = `${totalFcfa.toLocaleString('fr-FR')} FCFA`;
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p class="text-center text-sm text-amber-200/70 py-8">Votre panier est vide. Sélectionnez un format de Super Kilichi.</p>`;
+        form.classList.add('hidden');
+        return;
+      }
+
+      form.classList.remove('hidden');
+      container.innerHTML = cart.map(item => `
+        <div class="flex items-center justify-between bg-sahel-dark/80 border border-white/10 rounded-xl p-3">
+          <div>
+            <p class="text-xs font-bold text-white">${item.name}</p>
+            <p class="text-xs text-sahel-yellow font-bold">${(item.price * item.qty).toLocaleString('fr-FR')} FCFA</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="changeQty(${item.id}, -1)" class="w-6 h-6 rounded bg-white/10 font-bold text-xs">-</button>
+            <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+            <button onclick="changeQty(${item.id}, 1)" class="w-6 h-6 rounded bg-white/10 font-bold text-xs">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCart(open) {
+      const overlay = document.getElementById('cart-overlay');
+      const drawer = document.getElementById('cart-drawer');
+      if (open) {
+        overlay.classList.remove('hidden');
+        setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
+      } else {
+        drawer.classList.add('translate-x-full');
+        setTimeout(() => overlay.classList.add('hidden'), 300);
+      }
+    }
+
+    async function placeOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('client-name').value.trim();
+      const phone = document.getElementById('client-phone').value.trim();
+      const zone = document.getElementById('client-zone').value.trim();
+      const paymentMethod = document.getElementById('client-payment').value;
+      const totalFcfa = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+
+      try {
+        await fetch(`${API_BASE_URL}/orders`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            fullName: name,
+            phone,
+            city: zone,
+            address: zone,
+            paymentMethod,
+            items: cart.map(i => ({ productId: i.id, quantity: i.qty }))
+          })
+        });
+      } catch (_) {}
+
+      const lines = cart.map(i => `- ${i.qty}x ${i.name}`).join('%0A');
+      const msg = `Bonjour *SUPER KILICHI* ! Nouvelle commande :%0A%0A*Client :* ${name}%0A*Tél :* ${phone}%0A*Lieu / Livraison :* ${zone}%0A*Paiement :* ${paymentMethod}%0A%0A*Articles :*%0A${lines}%0A%0A*Total : ${totalFcfa.toLocaleString('fr-FR')} FCFA*`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBERS[0]}?text=${msg}`, '_blank');
+      cart = [];
+      updateCart();
+      e.target.reset();
+      toggleCart(false);
+    }
+
+    renderProducts();
+    updateCart();
+
+    // Numéro WhatsApp de la secrétaire (sans le '+')
+
+// Compteur de commande (commence à 101 et s'incrémente à chaque envoi)
+let orderSequence = Number(localStorage.getItem('sk_order_seq') || 101);
+
+function getNextOrderNumber() {
+  const current = orderSequence;
+  orderSequence += 1;
+  localStorage.setItem('sk_order_seq', String(orderSequence));
+  return `n°${current}`;
+}
+
+function formatCurrentDateTime() {
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('fr-FR', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric'
+  });
+  const timeStr = now.toLocaleTimeString('fr-FR', {
+    hour: '2-digit',
+    minute: '2-digit'
+  });
+  return `${dateStr} à ${timeStr}`;
+}
+
+function getCurrentLocation() {
+  return new Promise((resolve) => {
+    const manualZone = document.getElementById('client-zone')?.value?.trim() || '';
+
+    if (!navigator.geolocation) {
+      resolve(manualZone || 'Non renseignée');
+      return;
+    }
+
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const lat = pos.coords.latitude.toFixed(6);
+        const lng = pos.coords.longitude.toFixed(6);
+        const mapsLink = `https://maps.google.com/?q=${lat},${lng}`;
+        const label = manualZone ? `${manualZone} (${mapsLink})` : mapsLink;
+        resolve(label);
+      },
+      () => {
+        // Si le client refuse ou si le GPS est désactivé, on utilise le quartier saisi
+        resolve(manualZone || 'Non renseignée');
+      },
+      { enableHighAccuracy: true, timeout: 6000 }
+    );
+  });
+}
+
+const SECRETARY_WHATSAPP = '22666049458';
+const BACKEND_PUBLIC_URL = 'http://localhost:3000/api/public';
+
+function formatLocalDateTimeFallback() {
+  const now = new Date();
+  return `${now.toLocaleDateString('fr-FR')} à ${now.toLocaleTimeString('fr-FR', {
+    hour: '2-digit',
+    minute: '2-digit'
+  })}`;
+}
+
+function getCurrentLocation() {
+  return new Promise((resolve) => {
+    const manualZone = document.getElementById('client-zone')?.value?.trim() || '';
+
+    if (!navigator.geolocation) {
+      resolve(manualZone || 'Non renseignée');
+      return;
+    }
+
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        const lat = pos.coords.latitude.toFixed(6);
+        const lng = pos.coords.longitude.toFixed(6);
+        const mapsLink = `https://maps.google.com/?q=${lat},${lng}`;
+        resolve(manualZone ? `${manualZone} (${mapsLink})` : mapsLink);
+      },
+      () => {
+        resolve(manualZone || 'Non renseignée');
+      },
+      { enableHighAccuracy: true, timeout: 6000 }
+    );
+  });
+}
+
+async function sendDeliveryToSecretary() {
+  const clientName = document.getElementById('client-name')?.value?.trim() || 'Non précisé';
+  const clientPhone = document.getElementById('client-phone')?.value?.trim() || '';
+  const geolocation = await getCurrentLocation();
+
+  let itemsSummary = '10 sachets de 500F';
+  let totalAmount = 5000;
+
+  if (typeof cart !== 'undefined' && Array.isArray(cart) && cart.length > 0) {
+    itemsSummary = cart
+      .map((item) => {
+        const label = item.qty > 1 ? 'sachets' : 'sachet';
+        return `${item.qty} ${label} de ${item.price}F (${item.flavor})`;
+      })
+      .join(', ');
+    totalAmount = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  }
+
+  let message =
+    `Bonjour Madame la Secrétaire, nouvelle demande de livraison SUPER KILICHI :\n` +
+    `• Commande n°101 : ${itemsSummary}\n` +
+    `• Livraison à Mr/Mdm : ${clientName}\n` +
+    `• Géolocalisation : ${geolocation}\n` +
+    `• Date et heure : ${formatLocalDateTimeFallback()}`;
+
+  try {
+    const res = await fetch(`${BACKEND_PUBLIC_URL}/delivery-request`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fullName: clientName,
+        phone: clientPhone,
+        geolocation,
+        itemsSummary,
+        totalAmount
+      })
+    });
+
+    if (res.ok) {
+      const data = await res.json();
+      if (data.message) {
+        message = data.message;
+      }
+    }
+  } catch (err) {
+    console.warn('Serveur non joint, ouverture WhatsApp avec données locales :', err);
+  }
+
+  const whatsappUrl = `https://wa.me/${SECRETARY_WHATSAPP}?text=${encodeURIComponent(message)}`;
+  window.open(whatsappUrl, '_blank');
+}
+  </script>
+</body>
+</html>
